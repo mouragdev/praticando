@@ -1,3 +1,3 @@
 # Pracitando comando Git
 
-Fixando conceitos de git bash, utilizando branchs, merges e etc.
+Fixando conceitos de git, utilizando branchs, merges e etc.
