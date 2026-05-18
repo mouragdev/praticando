@@ -19,6 +19,7 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 2rem;
     color: white;
     font-family: sans-serif;
 }
