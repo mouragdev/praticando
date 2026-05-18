@@ -19,6 +19,7 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 2rem;
     color: white;
     font-family: sans-serif;
 }
@@ -27,13 +28,16 @@ main article {
     border: 1px solid white;
     border-radius: 2rem;
     padding: 7rem 2rem;
-    width: 30%;
+    width: 40%;
     height: fit-content;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 1rem;
+}
+
+main article h1 {
+    margin-bottom: 1rem;
 }
 
 main article p {
@@ -42,17 +46,11 @@ main article p {
     width: 60%;
 }
 
-main article form {
-    display: flex;
-    flex-direction: column;
-    width: 30%;
-}
-
-main article form label {
+main article label {
     margin-bottom: .5rem;
 }
 
-main article form input {
+main article input {
     margin-bottom: 2rem;
     padding: .5rem 1rem;
     text-align: center;
@@ -61,13 +59,16 @@ main article form input {
 input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {
   -webkit-appearance: none;
+  appearance: none;
   margin: 0;
 }
 
 input[type=number] {
   -moz-appearance: textfield;
+  appearance: textfield;
 }
 
-main article form button {
+main article button {
     padding: 1rem;
+    margin-bottom: 2rem;
 }

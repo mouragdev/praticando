@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Link CSS -->
-     <link rel="stylesheet" href="/css/style.css">
+     <link rel="stylesheet" href="./css/style.css">
 
     <title>Praticando</title>
 </head>
@@ -14,17 +14,32 @@
         <article>
             <h1>Calculadora de Desconto</h1>
             <p>Adicione o valor do produto e o valor em % do desconto para descobrir o valor final</p>
-            <form action="">
-                <label for="valor">Preço Inicial</label>
-                <input type="number" id="valor">
+            <label for="valor">Preço Inicial</label>
+            <input type="number" id="valor">
 
-                <label for="desconto">Desconto em %</label>
-                <input type="number" id="desconto">
+            <label for="desconto">Desconto em %</label>
+            <input type="number" id="desconto">
 
-                <button onclick="">Calcular Desconto</button>
-            </form>
-            <p id="valor-final"></p>
+            <button onclick="calcularDesconto()">Calcular Desconto</button>         
+            
+            <p id="resultado"></p>
+        </article>
+
+        <article>
+            <h1>Calcule seu IMC</h1>
+            <p>Calcule seu IMC e descubra em qual caterogia seu peso se enquadra</p>
+            <label for="peso">Peso</label>
+            <input type="number" id="peso" placeholder="Peso em KG">
+
+            <label for="altura">Altura</label>
+            <input type="number" id="altura" placeholder="Altura em Metros">
+
+            <button onclick="calcularImc()">Calcular IMC</button>         
+            
+            <p id="resultadoimc"></p>
         </article>
     </main>
+
+    <script src="/js/index.js"></script>
 </body>
 </html>
